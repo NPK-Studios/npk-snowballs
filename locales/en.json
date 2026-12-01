@@ -1,0 +1,8 @@
+{
+    "target": "Make a snowball",
+    "progress": "Making a snowball...",
+    "got": "Snowballs made (+%s)",
+    "full": "You already have too many snowballs",
+    "cooldown": "Wait a moment",
+    "noSnow": "There is no snow here"
+}
